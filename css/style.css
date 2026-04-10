@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #111;
+    background-color: #fff;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Top Banner (최상단 화면 10% 높이 이미지) */
+.top-banner {
+    width: 100%;
+    height: 10vh; /* 화면 전체 높이의 10분의 1 */
+    /* 전달해주신 갸스비(Gatsby) 이미지를 폴더에 저장하고 아래 경로를 맞춰주세요. */
+    background-image: url('../gatsby-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #dee2e6; /* 이미지가 없을 때를 대비한 임시 배경색 */
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: #f5f5f5;
+    height: 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    font-size: 12px;
+}
+
+.top-bar-left {
+    display: flex;
+    align-items: center;
+}
+
+.jordan-icon {
+    height: 18px;
+    opacity: 0.8;
+}
+
+.top-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+}
+
+.top-bar-right a:hover {
+    color: #757575;
+}
+
+.divider {
+    color: #111;
+    font-weight: normal;
+}
+
+/* Main Navigation */
+.main-header {
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    z-index: 100;
+}
+
+.logo-container {
+    flex: 1;
+}
+
+.nike-logo {
+    height: 22px; /* standard Nike logo size on nav */
+}
+
+.main-nav {
+    display: flex;
+    gap: 24px;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.main-nav a {
+    transition: color 0.2s;
+}
+
+.main-nav a:hover {
+    color: #757575;
+}
+
+.main-nav a.highlight-text {
+    color: #db2b2b; /* Reddish color similar to screenshot */
+    font-weight: 600;
+}
+
+.header-actions {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f5;
+    border-radius: 100px;
+    padding: 8px 16px;
+    width: 180px;
+    transition: background-color 0.2s;
+}
+
+.search-box:hover {
+    background-color: #ebebeb;
+}
+
+.search-box i {
+    color: #757575;
+    margin-right: 12px;
+    font-size: 16px;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    width: 100%;
+    font-weight: 500;
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.icon-btn:hover {
+    background-color: #e5e5e5;
+}
+
+/* Image Grid */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    width: 100%;
+}
+
+.grid-item {
+    width: 100%;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.grid-item:hover img {
+    transform: scale(1.05); /* Subtle scale effect on hover */
+}
+
+/* Bottom Promo Section */
+.bottom-promo {
+    background-color: #f7ece2; /* Soft beige cream from the screenshot */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px 140px;
+}
+
+.orange-logo {
+    height: 40px;
+    margin-bottom: 24px;
+    /* This filter changes the pure black SVG to the energetic orange color (#fa5400) */
+    filter: invert(39%) sepia(87%) saturate(2713%) hue-rotate(352deg) brightness(98%) contrast(98%);
+}
+
+.promo-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 130px;
+    line-height: 0.85;
+    color: #111;
+    text-align: center;
+    font-weight: 400;
+    letter-spacing: -3px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .image-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+@media (max-width: 900px) {
+    .image-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .main-nav {
+        display: none;
+    }
+    .promo-title {
+        font-size: 90px;
+    }
+}
+@media (max-width: 600px) {
+    .image-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .top-bar, .main-header {
+        padding: 0 20px;
+    }
+    .search-box {
+        display: none; 
+    }
+}
