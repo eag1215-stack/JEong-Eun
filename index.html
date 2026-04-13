@@ -1,99 +1,282 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nike-style Portfolio Layout</title>
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts for Serif Typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <title>GATSBY COOL SPRAY | Premium Concept</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Premium large typography fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,600;1,600&family=Dancing+Script:wght@400;700&family=Syncopate:wght@400;700&family=Outfit:wght@200;300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- 최상단 배너 (화면의 1/10) -->
-    <div class="top-banner"></div>
 
-    <!-- Top Bar -->
-    <div class="top-bar">
-        <div class="top-bar-left">
-            <img src="https://upload.wikimedia.org/wikipedia/en/3/37/Jumpman_logo.svg" alt="Jordan Logo" class="jordan-icon">
+    <nav class="premium-nav">
+        <div class="nav-logo">GATSBY</div>
+        <ul class="nav-links">
+            <li><a href="#" id="intro-btn">INTRO</a></li>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#product">Product</a></li>
+            <li><a href="#lineup">Lineup</a></li>
+            <li><a href="#story">Story</a></li>
+            <li><a href="#shorts">Shorts</a></li>
+        </ul>
+    </nav>
+
+    <!-- 1. HERO SECTION (CINEMATIC) -->
+    <section class="hero-cinematic" id="hero">
+        <div class="video-bg-wrapper">
+            <!-- YouTube Background Embed -->
+            <iframe 
+                class="hero-video-iframe" 
+                src="https://www.youtube.com/embed/eDWgdNu5JHA?autoplay=1&mute=1&loop=1&playlist=eDWgdNu5JHA&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&enablejsapi=1" 
+                frameborder="0" 
+                allow="autoplay; encrypted-media" 
+                allowfullscreen>
+            </iframe>
         </div>
-        <div class="top-bar-right">
-            <a href="#">고객센터</a>
-            <span class="divider">|</span>
-            <a href="#">멤버 가입</a>
-            <span class="divider">|</span>
-            <a href="#">로그인</a>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- NEW: HERO DESCRIPTION SECTION (Moves text out of the video area) -->
+    <section class="hero-description-section dark-bg reveal">
+        <!-- 주소창을 영상 바로 아래(섹션 최상단)로 이동 -->
+        <a href="https://naver.me/GsBlay6m" target="_blank" class="external-video-link">https://naver.me/GsBlay6m</a>
+
+        <div class="hero-content">
+            <p class="tagline">Cooling. Fresh. Powerful.</p>
+            <h1>GATSBY COOL SPRAY</h1>
+            <h2>KEEP YOUR BODY DRY</h2>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- 4. PRODUCT HERO SECTION (FROM REFERENCE PAGE) -->
+    <section class="product-hero reveal" id="product">
+        <div class="product-hero-bg"></div>
+        <div class="product-hero-content">
+            <div class="product-main-image">
+                <img src="product.jpg" alt="Gatsby Product" class="product-image-actual">
+            </div>
+            <div class="product-main-text">
+                <h1>Powder Deodorant Spray Cool Citrus</h1>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="lineup-section dark-bg reveal" id="lineup">
+        <div class="lineup-box">
+            <h2 class="section-heading">Product Lineup</h2>
+            <div class="lineup-grid">
+                <div class="lineup-item">
+                    <div class="lineup-img">
+                        <img src="lineup1.jpg" alt="Ice Citrus" class="img-front">
+                        <img src="lineup1_hover.jpg" alt="Ice Citrus Hover" class="img-back">
+                    </div>
+                    <h3>Ice Citrus</h3>
+                    <p>Instant freezing sensation.</p>
+                </div>
+                <div class="lineup-item">
+                    <div class="lineup-img">
+                        <img src="lineup2.jpg" alt="Clear Ocean" class="img-front">
+                        <img src="lineup2_hover.jpg" alt="Clear Ocean Hover" class="img-back">
+                    </div>
+                    <h3>Clear Ocean</h3>
+                    <p>Long-lasting oceanic breeze.</p>
+                </div>
+                <div class="lineup-item">
+                    <div class="lineup-img">
+                        <img src="lineup3.jpg" alt="Unscented" class="img-front">
+                        <img src="lineup3_hover.jpg" alt="Unscented Hover" class="img-back">
+                    </div>
+                    <h3>Unscented</h3>
+                    <p>Pure cooling power without fragrance.</p>
+                </div>
+                <div class="lineup-item">
+                    <div class="lineup-img">
+                        <img src="lineup4.jpg" alt="Aqua Breeze" class="img-front">
+                        <img src="lineup4_hover.jpg" alt="Aqua Breeze Hover" class="img-back">
+                    </div>
+                    <h3>Aqua Breeze</h3>
+                    <p>Refreshing post-workout coolness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. INGREDIENT / FEATURE STORY SECTION -->
+    <section class="story-section dark-bg" id="story">
+        <div class="cinematic-split">
+            <div class="c-image mint-bg reveal-left reveal"></div>
+            <div class="c-text reveal-right reveal">
+                <canvas class="particle-canvas"></canvas>
+                <h2>멘톨 성분의<br><span class="glow-text">강력한 쿨링 효과</span></h2>
+                <div class="accent-bar accent-blue"></div>
+                <p>멘톨 성분이 함유되어 있어<br>사용 후, 상쾌함이 오랫동안 유지됩니다.</p>
+            </div>
+        </div>
+
+        <div class="cinematic-split reverse">
+            <div class="c-image powder-bg reveal-right reveal"></div>
+            <div class="c-text reveal-left reveal">
+                <canvas class="particle-canvas"></canvas>
+                <h2>파우더로 보송하게~<br><span class="glow-text glow-powder">‘스무스 파우더’</span></h2>
+                <div class="accent-bar accent-powder"></div>
+                <p>땀과 피지를 흡수하여<br>보송보송한 피부를 장시간 지속시켜 줍니다.</p>
+            </div>
+        </div>
+
+        <div class="cinematic-split">
+            <div class="c-image green-bg reveal-left reveal"></div>
+            <div class="c-text reveal-right reveal">
+                <canvas class="particle-canvas"></canvas>
+                <h2>녹차성분의<br><span class="glow-text glow-green">피부 진정 효과</span></h2>
+                <div class="accent-bar accent-green"></div>
+                <p>카테킨을 함유한 녹차성분 배합으로<br>더위로 지친 피부의 진능효과가 뛰어납니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. BLOG / CONTENT SECTION -->
+    <section class="blog-container dark-bg reveal" id="blog">
+        <div class="testimonials-box border-box">
+            <h2 class="section-heading">Customer Testimonials</h2>
+            <div class="blog-grid">
+                <div class="white-card">
+                    <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="card-link">
+                        <div class="card-img thumb-1"></div>
+                    </a>
+                    <div class="card-content">
+                        <h3>The Science of Cooling</h3>
+                        <p>How menthol interacts with heat receptors to drop skin temperature instantly.</p>
+                        <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="read-btn">Read More</a>
+                    </div>
+                </div>
+                <div class="white-card">
+                    <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="card-link">
+                        <div class="card-img thumb-2"></div>
+                    </a>
+                    <div class="card-content">
+                        <h3>Beating Summer Sweat</h3>
+                        <p>Why powder sprays are superior to roll-ons in high humidity environments.</p>
+                        <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="read-btn">Read More</a>
+                    </div>
+                </div>
+                <div class="white-card">
+                    <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="card-link">
+                        <div class="card-img thumb-3"></div>
+                    </a>
+                    <div class="card-content">
+                        <h3>Athletic Recovery</h3>
+                        <p>Post-workout cooldown strategies for professional and amateur athletes.</p>
+                        <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="read-btn">Read More</a>
+                    </div>
+                </div>
+                <!-- 추가된 카드 3장 -->
+                <div class="white-card">
+                    <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="card-link">
+                        <div class="card-img thumb-4"></div>
+                    </a>
+                    <div class="card-content">
+                        <h3>Freshness Redefined</h3>
+                        <p>Experience the ultimate freshness with Gatsby's long-lasting formula.</p>
+                        <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="read-btn">Read More</a>
+                    </div>
+                </div>
+                <div class="white-card">
+                    <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="card-link">
+                        <div class="card-img thumb-5"></div>
+                    </a>
+                    <div class="card-content">
+                        <h3>Grooming Architecture</h3>
+                        <p>The engineering behind premium grooming products for modern men.</p>
+                        <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="read-btn">Read More</a>
+                    </div>
+                </div>
+                <div class="white-card">
+                    <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="card-link">
+                        <div class="card-img thumb-6"></div>
+                    </a>
+                    <div class="card-content">
+                        <h3>Skin Care Innovation</h3>
+                        <p>Natural ingredients and technological advances in spray cooling.</p>
+                        <a href="https://blog.naver.com/eag4801/224239445218" target="_blank" class="read-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FINAL IMPACT SECTION -->
+    <section class="final-impact reveal">
+        <div class="impact-overlay"></div>
+        <div class="impact-text">
+            <h2>Stay Cool. Stay Dry.</h2>
+        </div>
+    </section>
+
+    <!-- 5. CINEMATIC SPLIT SHORTS (2-Column Layout) -->
+    <section class="shorts-section dark-bg reveal" id="shorts">
+        <div class="shorts-title">
+            <span class="accent-bar" style="margin: 0 auto 1.5rem;"></span>
+            <h3>EXPERIENCE THE CHILL</h3>
+        </div>
+        <div class="shorts-container split-layout">
+            <!-- Left: Hero Video -->
+            <div class="shorts-frame hero-video-frame">
+                <iframe 
+                    class="shorts-video-iframe" 
+                    src="https://www.youtube.com/embed/RVWPOVpvaL8?autoplay=1&mute=1&loop=1&playlist=RVWPOVpvaL8&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1" 
+                    frameborder="0" 
+                    allow="autoplay; encrypted-media" 
+                    allowfullscreen>
+                </iframe>
+                <div class="frame-glow"></div>
+                <div class="frame-scanline"></div>
+            </div>
+
+            <!-- Right: Interactive Side Story Frame -->
+            <div class="shorts-frame hero-image-frame" id="side-story-frame">
+                <img src="side1.jpg" alt="Cinematic Side Look" class="shorts-static-img" id="story-image">
+                <div class="frame-glow"></div>
+                <div class="story-counter">
+                    <span id="current-page">1</span> / 8
+                </div>
+                <div class="frame-overlay-tex">CLICK TO SEE NEXT STORY</div>
+            </div>
+        </div>
+        <!-- 구매 페이지 바로가기 버튼 추가 -->
+        <div style="margin-top: 6rem;" class="rainbow-link-container">
+            <canvas class="rainbow-canvas"></canvas>
+            <a href="https://naver.me/GsBlay6m" target="_blank" class="external-video-link">https://naver.me/GsBlay6m</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GATSBY. Premium Grooming Architecture.</p>
+    </footer>
+
+    <!-- INTRO VIDEO OVERLAY -->
+    <div id="intro-overlay" class="intro-overlay">
+        <div class="intro-close-btn">&times;</div>
+        <div class="intro-video-wrapper">
+            <iframe 
+                id="intro-video-iframe"
+                class="intro-video-player" 
+                src="https://www.youtube.com/embed/iieF00G9iSo?autoplay=0&mute=0&rel=0&modestbranding=1&enablejsapi=1" 
+                frameborder="0" 
+                allow="autoplay; encrypted-media" 
+                allowfullscreen>
+            </iframe>
         </div>
     </div>
 
-    <!-- Main Navigation Header -->
-    <header class="main-header">
-        <div class="logo-container">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg" alt="Nike Logo" class="nike-logo">
-        </div>
-        <nav class="main-nav">
-            <a href="#">New Releases</a>
-            <a href="#">Men</a>
-            <a href="#">Women</a>
-            <a href="#">Kids</a>
-            <a href="#">Sale</a>
-            <a href="#" class="highlight-text">Member Days</a>
-        </nav>
-        <div class="header-actions">
-            <div class="search-box">
-                <i class="fa-solid fa-magnifying-glass"></i>
-                <input type="text" placeholder="검색">
-            </div>
-            <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
-            <button class="icon-btn"><i class="fa-solid fa-bag-shopping"></i></button>
-        </div>
-    </header>
-
-    <!-- Main Image Grid (10 Images) -->
-    <!-- 디자인에 맞춰 5열 2행으로 구성되어 있습니다. 나중에 src 속성의 주소를 원하는 이미지 경로로 변경하세요. -->
-    <section class="image-grid">
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80" alt="Grid Image 1">
-        </div>
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=80" alt="Grid Image 2">
-        </div>
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Grid Image 3">
-        </div>
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?auto=format&fit=crop&w=600&q=80" alt="Grid Image 4">
-        </div>
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=600&q=80" alt="Grid Image 5">
-        </div>
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1579338559194-a162d19bf842?auto=format&fit=crop&w=600&q=80" alt="Grid Image 6">
-        </div>
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=600&q=80" alt="Grid Image 7">
-        </div>
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&w=600&q=80" alt="Grid Image 8">
-        </div>
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1552346154-21d32810baa3?auto=format&fit=crop&w=600&q=80" alt="Grid Image 9">
-        </div>
-        <div class="grid-item">
-            <img src="https://images.unsplash.com/photo-1518002171953-a080ee817e1f?auto=format&fit=crop&w=600&q=80" alt="Grid Image 10">
-        </div>
-    </section>
-
-    <!-- Bottom Promo Banner -->
-    <section class="bottom-promo">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg" alt="Nike Orange Logo" class="orange-logo">
-        <h1 class="promo-title">Member<br>Days</h1>
-    </section>
-
+    <script src="script.js"></script>
 </body>
 </html>
